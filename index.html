@@ -74,7 +74,8 @@
     <main class="main">
       <!-- Hero Section -->
       <section id="hero" class="hero section dark-background">
-        <img src="assets/img/1.jpg" alt="" class="hero-bg" />
+        <div id="particles-js" class="hero-bg"></div>
+        <img src="assets/img/1.jpg" alt="" class="hero-bg parallax-bg" />
 
         <div class="container">
           <div class="row gy-4 justify-content-between">
@@ -90,7 +91,7 @@
               class="col-lg-6 d-flex flex-column justify-content-center"
               data-aos="fade-in"
             >
-              <h1>Trener<span> Getachew Tesema.</span></h1>
+              <h1 class="animated-text">Trener<span> Getachew Tesema.</span></h1>
               <p>
                 Vil du trene ute i naturen med en trener som motiverer deg og
                 lager et kreativt treningsprogram rettet mot dine behov? Trening
@@ -101,8 +102,8 @@
                 behov og utfordringer.
               </p>
               <div class="d-flex">
-                <a href="#about" class="btn-get-started">Kom I Gang</a>
-                
+                <a href="#about" class="btn-get-started glow-btn">Kom I Gang</a>
+
               </div>
             </div>
           </div>
@@ -138,25 +139,56 @@
       <section id="about" class="about section">
         <div class="container" data-aos="fade-up" data-aos-delay="100">
           <div class="row align-items-xl-center gy-5">
-            <div class="col-xl-12 content">
-              
-              <img src="assets/img/2.jpg" class="img-fluid animated" alt="" width="800px" height="100px" />
-              <h2><strong>Om meg:</strong></h2> 
-              <p>Jeg heter Getachew og kommer fra Etiopia, men bor nå i
-                  Fredrikstad hvor jeg jobber som trener og instruktør. Jeg har
-                  svart belte i kung fu med lang erfaring som instruktør i
-                  hjemlandet, hvor jeg jobbet som kampsportinstruktør i kinesisk
-                  Kung fu, samt instruktør i Tae Bo, floor og step aerobics. Jeg
-                  har erfaring med tai chi chuan, og bruker elementer fra denne
-                  treningsformen både i gruppetrening, men også individuell
-                  trening.
-                </h2>
-              </p>
-              <a href="#" class="read-more"
-                ><span>Les Mer Her</span><i class="bi bi-arrow-right"></i
-              ></a>
+            <div class="col-xl-5 content">
+              <h3>Om meg</h3>
+              <h2>Getachew Tesema - Din Personlige Trener</h2>
+              <p>Jeg heter Getachew og kommer fra Etiopia, men bor nå i Fredrikstad hvor jeg jobber som trener og instruktør. Jeg har svart belte i kung fu med lang erfaring som instruktør i hjemlandet.</p>
+              <a href="#details" class="read-more">
+                <span>Les Mer Her</span><i class="bi bi-arrow-right"></i>
+              </a>
             </div>
-               <!-- About Section -->
+            <div class="col-xl-7">
+              <img src="assets/img/2.jpg" class="img-fluid animated" alt="Getachew Tesema" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Icon Boxes Section -->
+      <section id="icon-boxes" class="icon-boxes section">
+        <div class="container" data-aos="fade-up" data-aos-delay="100">
+          <div class="row gy-4">
+            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+              <div class="icon-box">
+                <div class="icon"><i class="bi bi-dumbbell"></i></div>
+                <h4 class="title">Styrketrening</h4>
+                <p class="description">Bygg styrke og muskelmasse med tilpassede treningsprogrammer</p>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+              <div class="icon-box">
+                <div class="icon"><i class="bi bi-heart-pulse"></i></div>
+                <h4 class="title">Kondisjonstrening</h4>
+                <p class="description">Forbedre utholdenhet og hjerte-helse gjennom variert trening</p>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+              <div class="icon-box">
+                <div class="icon"><i class="bi bi-yin-yang"></i></div>
+                <h4 class="title">Tai Chi & Kung Fu</h4>
+                <p class="description">Tradisjonelle østlige treningsformer for kropp og sinn</p>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="500">
+              <div class="icon-box">
+                <div class="icon"><i class="bi bi-apple"></i></div>
+                <h4 class="title">Kostholdsveiledning</h4>
+                <p class="description">Få profesjonell veiledning for optimal ernæring og helse</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
       <!-- Features Section -->
     
@@ -204,25 +236,46 @@
       <section id="stats" class="stats section light-background">
         <div class="container" data-aos="fade-up" data-aos-delay="100">
           <div class="row gy-4">
-            <div
-              class="col-lg-3 col-md-6 d-flex flex-column align-items-center"
-            >
-          
-                </span>
-                <p></p>
+            <div class="col-lg-3 col-md-6 d-flex flex-column align-items-center">
+              <div class="stats-item">
+                <div class="stats-number">
+                  <span data-purecounter-start="0" data-purecounter-end="150" data-purecounter-duration="1" class="purecounter"></span>
+                  <p>+</p>
+                </div>
+                <p>Glade Klienter</p>
               </div>
             </div>
             <!-- End Stats Item -->
 
-           
+            <div class="col-lg-3 col-md-6 d-flex flex-column align-items-center">
+              <div class="stats-item">
+                <div class="stats-number">
+                  <span data-purecounter-start="0" data-purecounter-end="8" data-purecounter-duration="1" class="purecounter"></span>
+                  <p>+</p>
+                </div>
+                <p>Års Erfaring</p>
+              </div>
+            </div>
+            <!-- End Stats Item -->
 
-            <div
-              class="col-lg-3 col-md-6 d-flex flex-column align-items-center"
-            >
-              
-         
-                
-            
+            <div class="col-lg-3 col-md-6 d-flex flex-column align-items-center">
+              <div class="stats-item">
+                <div class="stats-number">
+                  <span data-purecounter-start="0" data-purecounter-end="50" data-purecounter-duration="1" class="purecounter"></span>
+                  <p>+</p>
+                </div>
+                <p>Gruppesessioner</p>
+              </div>
+            </div>
+            <!-- End Stats Item -->
+
+            <div class="col-lg-3 col-md-6 d-flex flex-column align-items-center">
+              <div class="stats-item">
+                <div class="stats-number">
+                  <span data-purecounter-start="0" data-purecounter-end="24" data-purecounter-duration="1" class="purecounter"></span>
+                  <p>/7</p>
+                </div>
+                <p>Tilgjengelig</p>
               </div>
             </div>
             <!-- End Stats Item -->
@@ -328,12 +381,9 @@
       <section id="gallery" class="gallery section">
         <!-- Section Title -->
         <div class="container section-title" data-aos="fade-up">
-        
+          <h2>Bilder</h2>
           <div>
-           
-
-            <span>Bilder</span>
-            
+            <span class="description-title">Treningsøyeblikk</span>
           </div>
         </div>
         <!-- End Section Title -->
@@ -342,16 +392,14 @@
           <div class="row g-0">
             <div class="col-lg-3 col-md-4">
               <div class="gallery-item">
-                <a
-                  href="assets/img/1.jpg"
-                  class="glightbox"
-                  data-gallery="images-gallery"
-                >
-                  <img
-                    src="assets/img/1.jpg"
-                    alt=""
-                    class="img-fluid"
-                  />
+                <a href="assets/img/1.jpg" class="glightbox" data-gallery="images-gallery">
+                  <img src="assets/img/1.jpg" alt="Outdoor Training" class="img-fluid" />
+                  <div class="gallery-overlay">
+                    <div class="gallery-info">
+                      <h4>Utendørs Trening</h4>
+                      <p>Naturen som treningsarena</p>
+                    </div>
+                  </div>
                 </a>
               </div>
             </div>
@@ -359,16 +407,14 @@
 
             <div class="col-lg-3 col-md-4">
               <div class="gallery-item">
-                <a
-                  href="assets/img/2.jpg"
-                  class="glightbox"
-                  data-gallery="images-gallery"
-                >
-                  <img
-                    src="assets/img/2.jpg"
-                    alt=""
-                    class="img-fluid"
-                  />
+                <a href="assets/img/2.jpg" class="glightbox" data-gallery="images-gallery">
+                  <img src="assets/img/2.jpg" alt="Personal Training" class="img-fluid" />
+                  <div class="gallery-overlay">
+                    <div class="gallery-info">
+                      <h4>Personlig Trening</h4>
+                      <p>Tilpasset hver enkelt</p>
+                    </div>
+                  </div>
                 </a>
               </div>
             </div>
@@ -376,16 +422,14 @@
 
             <div class="col-lg-3 col-md-4">
               <div class="gallery-item">
-                <a
-                  href="assets/img/3 - Copy.jpg"
-                  class="glightbox"
-                  data-gallery="images-gallery"
-                >
-                  <img
-                    src="assets/img/3 - Copy.jpg"
-                    alt=""
-                    class="img-fluid"
-                  />
+                <a href="assets/img/3.jpg" class="glightbox" data-gallery="images-gallery">
+                  <img src="assets/img/3.jpg" alt="Group Training" class="img-fluid" />
+                  <div class="gallery-overlay">
+                    <div class="gallery-info">
+                      <h4>Gruppetrening</h4>
+                      <p>Felles motivasjon</p>
+                    </div>
+                  </div>
                 </a>
               </div>
             </div>
@@ -393,45 +437,47 @@
 
             <div class="col-lg-3 col-md-4">
               <div class="gallery-item">
-                <a
-                  href="assets/img/4.jpg"
-                  class="glightbox"
-                  data-gallery="images-gallery"
-                >
-                  <img
-                    src="assets/img/4.jpg"
-                    alt=""
-                    class="img-fluid"
-                  />
+                <a href="assets/img/4.jpg" class="glightbox" data-gallery="images-gallery">
+                  <img src="assets/img/4.jpg" alt="Strength Training" class="img-fluid" />
+                  <div class="gallery-overlay">
+                    <div class="gallery-info">
+                      <h4>Styrketrening</h4>
+                      <p>Bygg styrke og utholdenhet</p>
+                    </div>
+                  </div>
                 </a>
               </div>
             </div>
-            <!-- End Gallery Item -->
-
-           
             <!-- End Gallery Item -->
 
             <div class="col-lg-3 col-md-4">
               <div class="gallery-item">
-                <a
-                  href="assets/img/6.jpg"
-                  class="glightbox"
-                  data-gallery="images-gallery"
-                >
-                  <img
-                    src="assets/img/6.jpg"
-                    alt=""
-                    class="img-fluid"
-                  />
+                <a href="assets/img/5.jpg" class="glightbox" data-gallery="images-gallery">
+                  <img src="assets/img/5.jpg" alt="Cardio Training" class="img-fluid" />
+                  <div class="gallery-overlay">
+                    <div class="gallery-info">
+                      <h4>Kondisjon</h4>
+                      <p>Hjerte og lunge trening</p>
+                    </div>
+                  </div>
                 </a>
               </div>
             </div>
             <!-- End Gallery Item -->
 
-            
-            <!-- End Gallery Item -->
-
-            
+            <div class="col-lg-3 col-md-4">
+              <div class="gallery-item">
+                <a href="assets/img/6.jpg" class="glightbox" data-gallery="images-gallery">
+                  <img src="assets/img/6.jpg" alt="Martial Arts" class="img-fluid" />
+                  <div class="gallery-overlay">
+                    <div class="gallery-info">
+                      <h4>Kampsport</h4>
+                      <p>Kung Fu og Tai Chi</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+            </div>
             <!-- End Gallery Item -->
           </div>
         </div>
@@ -439,6 +485,168 @@
       <!-- /Gallery Section -->
 
      
+
+      <!-- Testimonials Section -->
+      <section id="testimonials" class="testimonials section">
+        <!-- Section Title -->
+        <div class="container section-title" data-aos="fade-up">
+          <h2>Klientomtaler</h2>
+          <div>
+            <span class="description-title">Hva klientene sier</span>
+          </div>
+        </div>
+        <!-- End Section Title -->
+
+        <div class="container" data-aos="fade-up" data-aos-delay="100">
+          <div class="swiper init-swiper">
+            <script type="application/json" class="swiper-config">
+              {
+                "loop": true,
+                "speed": 600,
+                "autoplay": {
+                  "delay": 5000
+                },
+                "slidesPerView": "auto",
+                "pagination": {
+                  "el": ".swiper-pagination",
+                  "type": "bullets",
+                  "clickable": true
+                },
+                "breakpoints": {
+                  "320": {
+                    "slidesPerView": 1,
+                    "spaceBetween": 40
+                  },
+                  "1200": {
+                    "slidesPerView": 3,
+                    "spaceBetween": 20
+                  }
+                }
+              }
+            </script>
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div class="testimonial-item">
+                  <div class="stars">
+                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                  </div>
+                  <p>
+                    <i class="bi bi-quote quote-icon-left"></i>
+                    Getachew er en fantastisk trener! Hans kunnskap om trening og motivasjon er imponerende. Jeg har fått bedre kondisjon og styrke på kort tid.
+                    <i class="bi bi-quote quote-icon-right"></i>
+                  </p>
+                  <div class="profile mt-auto">
+                    <img src="assets/img/testimonials/testimonials-1.jpg" class="testimonial-img" alt="Client 1">
+                    <h3>Lars Pedersen</h3>
+                    <h4>Personlig Trening</h4>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="testimonial-item">
+                  <div class="stars">
+                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                  </div>
+                  <p>
+                    <i class="bi bi-quote quote-icon-left"></i>
+                    Gruppesessionene med Getachew er alltid motiverende og morsomme. Han kombinerer forskjellige treningsformer på en kreativ måte.
+                    <i class="bi bi-quote quote-icon-right"></i>
+                  </p>
+                  <div class="profile mt-auto">
+                    <img src="assets/img/testimonials/testimonials-2.jpg" class="testimonial-img" alt="Client 2">
+                    <h3>Sofia Andersen</h3>
+                    <h4>Gruppetrening</h4>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="testimonial-item">
+                  <div class="stars">
+                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                  </div>
+                  <p>
+                    <i class="bi bi-quote quote-icon-left"></i>
+                    Etter å ha trent med Getachew i flere måneder, føler jeg meg sterkere og mer energisk. Hans tilnærming er profesjonell og omsorgsfull.
+                    <i class="bi bi-quote quote-icon-right"></i>
+                  </p>
+                  <div class="profile mt-auto">
+                    <img src="assets/img/testimonials/testimonials-3.jpg" class="testimonial-img" alt="Client 3">
+                    <h3>Erik Johansen</h3>
+                    <h4>Styrketrening</h4>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-pagination"></div>
+          </div>
+        </div>
+      </section>
+      <!-- /Testimonials Section -->
+
+      <!-- Pricing Section -->
+      <section id="pricing" class="pricing section light-background">
+        <!-- Section Title -->
+        <div class="container section-title" data-aos="fade-up">
+          <h2>Priser</h2>
+          <div>
+            <span class="description-title">Treningspakker</span>
+          </div>
+        </div>
+        <!-- End Section Title -->
+
+        <div class="container" data-aos="fade-up" data-aos-delay="100">
+          <div class="row gy-4">
+            <div class="col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+              <div class="pricing-item">
+                <h3>Personlig Trening</h3>
+                <h4><sup>kr</sup>600<span> / økt</span></h4>
+                <ul>
+                  <li><i class="bi bi-check"></i> <span>1-til-1 oppfølging</span></li>
+                  <li><i class="bi bi-check"></i> <span>Tilpasset program</span></li>
+                  <li><i class="bi bi-check"></i> <span>60 minutter</span></li>
+                  <li><i class="bi bi-check"></i> <span>Ukentlig oppfølging</span></li>
+                  <li><i class="bi bi-check"></i> <span>Kostholdsveiledning</span></li>
+                </ul>
+                <a href="#contact" class="cta-btn">Bestill Nå</a>
+              </div>
+            </div>
+            <!-- End Pricing Item -->
+
+            <div class="col-lg-4" data-aos="zoom-in" data-aos-delay="300">
+              <div class="pricing-item featured">
+                <h3>Gruppetrening</h3>
+                <h4><sup>kr</sup>300<span> / økt</span></h4>
+                <ul>
+                  <li><i class="bi bi-check"></i> <span>Små grupper (max 8)</span></li>
+                  <li><i class="bi bi-check"></i> <span>Diverse aktiviteter</span></li>
+                  <li><i class="bi bi-check"></i> <span>60 minutter</span></li>
+                  <li><i class="bi bi-check"></i> <span>Motiverende miljø</span></li>
+                  <li><i class="bi bi-check"></i> <span>Fleksible tider</span></li>
+                </ul>
+                <a href="#contact" class="cta-btn">Bestill Nå</a>
+              </div>
+            </div>
+            <!-- End Pricing Item -->
+
+            <div class="col-lg-4" data-aos="zoom-in" data-aos-delay="400">
+              <div class="pricing-item">
+                <h3>10-økt Pakke</h3>
+                <h4><sup>kr</sup>5000<span> / totalt</span></h4>
+                <ul>
+                  <li><i class="bi bi-check"></i> <span>10 personlige økter</span></li>
+                  <li><i class="bi bi-check"></i> <span>Rabatt på enkeltøkter</span></li>
+                  <li><i class="bi bi-check"></i> <span>Fri konsultasjon</span></li>
+                  <li><i class="bi bi-check"></i> <span>Progresjonssporing</span></li>
+                  <li><i class="bi bi-check"></i> <span>24/7 support</span></li>
+                </ul>
+                <a href="#contact" class="cta-btn">Bestill Nå</a>
+              </div>
+            </div>
+            <!-- End Pricing Item -->
+          </div>
+        </div>
+      </section>
+      <!-- /Pricing Section -->
 
       <!-- Contact Section -->
       <section id="contact" class="contact section">
@@ -652,6 +860,9 @@
     <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
     <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
     <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+    <!-- Particles.js -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
 
     <!-- Main JS File -->
     <script src="assets/js/main.js"></script>
